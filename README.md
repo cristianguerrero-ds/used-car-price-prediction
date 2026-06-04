@@ -63,14 +63,38 @@ This type of solution can be used to:
 - and reduce manual decision-making in used car sales.
 
 ## Project Structure
-- notebook.ipynb: main analysis and modeling notebook
-- data/car_data.csv: source dataset
-## How to Run
-1. Open the notebook in Jupyter or VS Code.
+```
+used-car-price-prediction/
+├── data/
+│   └── car_data.csv
+├── .gitignore                              # Archivo para excluir carpetas temporales
+├── used_car_price_analysis.ipynb           # Análisis, modelado y entrenamiento con CatBoost
+├── README.md                               # Descripción del proyecto (este archivo)
+└── requirements.txt                        # Librerías necesarias (pandas, catboost, etc.)
+```
 
-2. Install the necessary libraries as indicated in the workbook.
+## Installation and Use
 
-3. Run the cells sequentially to reproduce the model analysis and training process.
+Follow these steps to replicate the project in your local environment:
+
+1. **Clone the repository:**
+```
+git clone https://github.com/cristianguerrero-ds/used-car-price-prediction
+cd used-car-price-prediction
+```
+
+2. **Create a virtual environment (Recommended):**
+```tap
+python -m venv venv
+
+# On Windows (Git Bash):
+source venv/Scripts/activate
+```
+
+3. **Install dependencies:**
+```tap
+pip install -r requirements.txt
+```
 
 ## Conclusion
 This workbook is not only a technical exercise but also a solid demonstration of how data-driven solutions can solve a real-world market problem in the automotive sector.
